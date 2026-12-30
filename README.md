@@ -86,7 +86,6 @@ pdflatex millennium_prizes
 ```
 MillenniumPrize/
 ├── millennium_prizes.tex          # Main document
-├── millennium_prizes.pdf          # Compiled output
 ├── frontpage.png                  # Cover image
 ├── chapters/
 │   ├── ch01_poincare.tex
@@ -106,7 +105,7 @@ MillenniumPrize/
 
 ## References
 
-The bibliography includes 29 references spanning the primary literature for each problem, standard graduate textbooks, and historical sources. See the compiled PDF for the full list.
+The bibliography includes 29 references spanning the primary literature for each problem, standard graduate textbooks, and historical sources. The full list appears at the end of the compiled document.
 
 ## License
 

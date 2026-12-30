@@ -157,7 +157,7 @@ Explain the Montgomery--Odlyzko law: the pair correlation of zeros of $\zeta(s)$
 
 \begin{enumerate}[label=\textbf{A3.\arabic*.},leftmargin=2.5em]
 \item \textbf{Circuit complexity lower bounds.}
-Prove that the function $\text{PARITY}$ requires exponential-size circuits in the restricted class $\mathrm{AC}^0$ (constant-depth, unbounded-fan-in AND/OR/NOT circuits), using the switching lemma. Contrast this with unrestricted Boolean circuits, where only superpolynomial lower bounds for explicit functions are known. Explain why this restricted lower bound does not by itself resolve $P$ versus $NP$.
+Prove that the function $\text{PARITY}$ requires exponential-size circuits in the restricted class $\mathrm{AC}^0$ (constant-depth, unbounded-fan-in AND/OR/NOT circuits), using the switching lemma. Contrast this with unrestricted Boolean circuits, which compute PARITY with linear-size circuits. Explain why this restricted lower bound does not by itself resolve $P$ versus $NP$.
 
 \item \textbf{NP-completeness of constraint satisfaction.}
 Prove the Schaefer dichotomy theorem: every 0--1 constraint satisfaction problem is either in P or NP-complete. Characterize exactly which constraint languages yield problems in P.
@@ -249,17 +249,17 @@ State the Gross--Zagier formula relating the height of a Heegner point to the de
 \]
 where $\rho$ runs over non-trivial zeros of $\zeta(s)$ and $h$ is a test function. Choosing $h$ supported near $\sigma = 1$ gives the zero-density estimate. The best unconditional exponent is $c = \frac{6}{7}$ (Huxley).
 
-\medskip\noindent\textbf{Problem A3.1.} \textit{Sketch.} The result follows from the fact that PARITY requires $\Omega(2^n / n)$ gates (Razborov--Smolensky for AC$^0$, extended to general circuits). For the barriers: algebrization extends the oracle separation technique using algebraic extensions of oracles; Aaronson and Wigderson showed that P vs NP cannot be resolved by algebraization alone, which covers all known proof techniques.
+\medskip\noindent\textbf{Problem A3.1.} \textit{Sketch.} PARITY requires exponential-size circuits in the restricted class $\mathrm{AC}^0$; this follows from lower-bound methods including the switching lemma. The bound does not extend to unrestricted Boolean circuits, which can compute PARITY with polynomial-size circuits. Algebrization extends relativization using algebraic extensions of oracles. Aaronson and Wigderson showed that algebrization is a limitation of a broad class of proof techniques, not that it covers every possible proof of P $\neq$ NP.
 
 \medskip\noindent\textbf{Problem A4.1.} \textit{Sketch.} The CKN theorem states that the singular set of a Leray--Hopf solution (points where $\nabla u$ is not locally bounded in $L^3$) has one-dimensional parabolic Hausdorff measure zero. The proof uses a Calder\'{o}n--Zygmund-type decomposition and a backward uniqueness argument for the heat equation.
 
 \medskip\noindent\textbf{Problem A5.1.} \textit{Sketch.} The BPST instanton is the connection $A = \frac{r^2}{r^2 + \lambda^2} g^{-1} dg$ on $S^3 \subset \mathbb{R}^4 \setminus \{0\}$ for SU(2), extended trivially in the radial direction. The action is $S = \frac{8\pi^2}{g^2}$ (finite), and the curvature is self-dual: $*F = F$. Instantons contribute to the path integral and their presence is tied to the topological vacuum structure of QCD, which is relevant to the mass gap.
 
-\medskip\noindent\textbf{Problem A7.1.} \textit{Sketch.} The Tate--Shafarevich group $\Sha(E/\mathbb{Q})$ fits into the exact sequence
+\medskip\noindent\textbf{Problem A7.1.} \textit{Sketch.} For each positive integer $n$, the $n$-Selmer group fits into the standard exact sequence
 \[
-0 \to E(\mathbb{Q}) \otimes \mathbb{Q}/\mathbb{Z} \to \prod_v H^1(\mathbb{Q}_v, E) \to \Sha(E/\mathbb{Q}) \to \text{Sel}(E/\mathbb{Q}) \to 0
+0 \to E(\mathbb{Q})/nE(\mathbb{Q}) \to \operatorname{Sel}_n(E/\mathbb{Q}) \to \Sha(E/\mathbb{Q})[n] \to 0.
 \]
-in the Cassels--Tate pairing framework. Finiteness of $\Sha$ would imply the weak BSD conjecture (rank formula without the leading constant). No example of infinite $\Sha$ is known, but no proof of finiteness exists in general.
+Here $\Sha(E/\mathbb{Q})[n]$ denotes the subgroup killed by $n$. The sequence shows how the Selmer group bounds the rational points modulo $n$ and the $n$-torsion in $\Sha$. Finiteness of $\Sha$ and the weak BSD rank formula are distinct assertions; neither follows from this exact sequence alone. Finiteness of $\Sha$ is open in general.
 
 %------------------------------------------------------------
 \subsection{Selected Full Solutions}
